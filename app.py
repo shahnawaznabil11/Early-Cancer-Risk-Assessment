@@ -330,7 +330,7 @@ with tab1:
         if prob >= 0.70:
             headline_class, headline_title, headline_desc = "traffic-red", "High Risk Identified", "Clinical presentation aligns with high-frequency risk cohorts."
         elif prob >= 0.40:
-            headline_class, headline_yellow, headline_desc = "traffic-yellow", "Moderate / Elevated Risk", "Noticeable accumulation of clinical pulmonary risk flags."
+            headline_class, headline_title, headline_desc = "traffic-yellow", "Moderate / Elevated Risk", "Noticeable accumulation of clinical pulmonary risk flags."
         else:
             headline_class, headline_title, headline_desc = "traffic-green", "Low Risk Profile", "Few reported clinical indicators corresponding with malignancy."
 
